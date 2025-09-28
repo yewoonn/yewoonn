@@ -9,7 +9,8 @@
 ### 1. Pathway-augmented Differential Transformers for Drug Response Prediction <br>
 : Built and optimized a pathway-aware drug response prediction model with differential cross attention
 - Poster @[RECOMB 2025 (2025.04.26)](https://recomb.org/recomb2025/index.html)
-- Poster @[KCC 2025 (2025.07.04)](https://www.kiise.or.kr/conference/kcc/2025/) (Undergraduate Poster session)
+- Poster @[KCC 2025 (2025.07.04)](https://www.kiise.or.kr/conference/kcc/2025/) ( 🎉 Excellence award in undergraduate division )
+
 <br>
 
 ### 2. Designing an Accessible Kiosk System with Screen Reader Support for the Visually Impaired <br>
@@ -25,6 +26,7 @@
 ## 📝 Certifications  
 - SQL Developer(SQLD), Korea Data Agency
 - Level 2 Certificate in Intellectual Property Competency, Korea Invention Promotion Association
+- Engineer Information Processing, Human Resources Development Service of Korea
 <br> 
 
 ## 🌱 Mentoring 
