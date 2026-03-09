@@ -10,6 +10,8 @@
 : Built and optimized a pathway-aware drug response prediction model with differential cross attention
 - Poster @[RECOMB 2025 (2025.04.26)](https://recomb.org/recomb2025/index.html)
 - Poster @[KCC 2025 (2025.07.04)](https://www.kiise.or.kr/conference/kcc/2025/) ( 🎉 Excellence award in undergraduate division )
+- SW Registration (2025.08.11)
+- Poster @[KOGO 2026 (2026.02.06)](https://www.kogo.or.kr/html/?pmode=inputList&smode=view&part=&intAcSeq=329) ( 🎉 Excellence award )
 
 <br>
 
@@ -30,13 +32,13 @@
 <br> 
 
 ## 🌱 Mentoring 
-- **2024~2025** IT Mentoring Program Instructor for Special Education (Gyeongin, Gwanghui middle school)
+- **2024~2025** IT Mentoring Program Instructor for Special Education (Gyeongin, Gwanghui middle/Gyeong-dong high school)
 - **2023** Youth Program Planner & Mentor (Seoul Gangbuk Youth Center)
 
 <br> 
 
 ## 💬 Contact Me
-- 📧 Email : **hanyw0207@naver.com**  
+- 📧 Email : **yebah@gmail.com**  
 - ✍️ Blog : [yebaaaaa.tistory.com](https://yebaaaaa.tistory.com/)
 - 📝 Portfolio : [yewoonn.github.io](https://yewoonn.github.io/)
 
