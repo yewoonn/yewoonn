@@ -12,7 +12,7 @@
 - Poster @[KCC 2025 (2025.07.04)](https://www.kiise.or.kr/conference/kcc/2025/) ( 🎉 Excellence award in undergraduate division )
 - SW Registration (2025.08.11)
 - Poster @[KOGO 2026 (2026.02.06)](https://www.kogo.or.kr/html/?pmode=inputList&smode=view&part=&intAcSeq=329) ( 🎉 Excellence award )
-- Accepted to the ISMB 2026 Proceedings Track (acceptance rate: 16%)
+- Accepted to the @[ISMB 2026 Proceedings Track](https://www.iscb.org/ismb2026/home) (acceptance rate: 16%)
 
 <br>
 
