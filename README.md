@@ -6,12 +6,13 @@
 - ✨ Connecting people and AI for real-world solutions.</li>
 
 ## 🚀 Projects
-### 1. Pathway-augmented Differential Transformers for Drug Response Prediction <br>
+### 1. DiSPA: Differential Substructure-Pathway Attention for Drug Response Prediction <br>
 : Built and optimized a pathway-aware drug response prediction model with differential cross attention
 - Poster @[RECOMB 2025 (2025.04.26)](https://recomb.org/recomb2025/index.html)
 - Poster @[KCC 2025 (2025.07.04)](https://www.kiise.or.kr/conference/kcc/2025/) ( 🎉 Excellence award in undergraduate division )
 - SW Registration (2025.08.11)
 - Poster @[KOGO 2026 (2026.02.06)](https://www.kogo.or.kr/html/?pmode=inputList&smode=view&part=&intAcSeq=329) ( 🎉 Excellence award )
+- Accepted to the ISMB 2026 Proceedings Track (acceptance rate: 16%)
 
 <br>
 
@@ -38,9 +39,8 @@
 <br> 
 
 ## 💬 Contact Me
-- 📧 Email : **yebah@gmail.com**  
+- 📧 Email : **yewoonn02@gmail.com**  
 - ✍️ Blog : [yebaaaaa.tistory.com](https://yebaaaaa.tistory.com/)
-- 📝 Portfolio : [yewoonn.github.io](https://yewoonn.github.io/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=150&section=footer&animation=twinkling" width="100%" />
 <!--
